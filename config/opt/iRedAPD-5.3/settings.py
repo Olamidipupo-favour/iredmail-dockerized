@@ -9,6 +9,7 @@
 # Import default settings.
 # You can always override default settings by placing custom settings in this
 # file.
+import utils.session
 from libs.default_settings import *
 ############################################################
 
